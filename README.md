@@ -1,4 +1,8 @@
 # Mufradāt App
+By:
+M.Sufyan Sohail
+M.Mujtaba Khurram
+M.Taha Ali
 
 Open `Mufradat.html` in any desktop browser (Chrome, Firefox, Edge).  
 No installation needed after first load.  
